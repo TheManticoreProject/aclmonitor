@@ -1,4 +1,4 @@
-![manticore-aclmonitor](./.github/banner.png)
+![AclMonitor](./.github/banner.png)
 
 <p align="center">
       A tool to monitor, snapshot, and compare Active Directory security descriptors over LDAP.
